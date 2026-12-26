@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CloudDroid</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #080d18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  background: #172d50;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.subtitle {
+  color: #91a2bb;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.card {
+  background: #111a2b;
+  border: 1px solid #26344d;
+  border-radius: 17px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.status {
+  color: #ffbd5b;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.screen {
+  background: #05070c;
+  border: 2px solid #33445e;
+  border-radius: 25px;
+  width: 220px;
+  height: 390px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.screen .phone-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.screen p {
+  color: #91a2bb;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #2778ed;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+button:active {
+  opacity: .8;
+}
+
+.info {
+  color: #91a2bb;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  color: #62738d;
+  font-size: 12px;
+  padding: 15px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <div class="logo">☁️</div>
+  <div>
+    <h1>CloudDroid</h1>
+    <div class="subtitle">YOUR ANDROID. YOUR CLOUD.</div>
+  </div>
+</header>
+
+<div class="card">
+  <h2>Android Cloud Phone</h2>
+  <p class="info">
+    Your virtual Android device will run on a remote
+    server and appear here in your browser.
+  </p>
+  <div class="status" id="status">
+    ● Android host not connected
+  </div>
+</div>
+
+<div class="card">
+  <h3>Virtual Android Device</h3>
+
+  <div class="screen">
+    <div class="phone-icon">📱</div>
+    <strong>Android Device</strong>
+    <p id="screenMessage">
+      Waiting for a real Android server connection.
+    </p>
+  </div>
+
+  <button onclick="checkConnection()">
+    CHECK CONNECTION
+  </button>
+</div>
+
+<div class="card">
+  <h3>Device information</h3>
+  <p class="info">
+    Device: Cloud Android<br>
+    Status: Waiting for server<br>
+    Remote display: Not connected<br>
+    Touch control: Not connected
+  </p>
+</div>
+
+<footer>
+  CloudDroid v1.0 · Android Cloud Platform
+</footer>
+
+</div>
+
+<script>
+function checkConnection() {
+  document.getElementById("status").textContent =
+    "● No Android server configured yet";
+
+  document.getElementById("screenMessage").textContent =
+    "The website is ready. Next we need to connect a real Android virtual device.";
+
+}
+</script>
+
+</body>
+</html>
